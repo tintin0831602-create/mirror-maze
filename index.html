@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#120c1c" />
+    <meta name="description" content="A pocket platformer starring Mallow, a pinkish-coral blob." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Mirror Maze" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Mirror Maze</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-wrap">
+        <div id="game"></div>
+      </div>
+      <div id="pad">
+        <div id="dpad-slot">
+          <div id="dpad" data-control="dpad" role="group" aria-label="Direction">
+            <span class="arm up"></span>
+            <span class="arm right"></span>
+            <span class="arm down"></span>
+            <span class="arm left"></span>
+            <span class="nub"></span>
+          </div>
+        </div>
+        <div class="face">
+          <div id="btn-b" data-control="b" role="button" aria-label="B">B</div>
+          <div id="btn-a" data-control="a" role="button" aria-label="A">A</div>
+        </div>
+        <div class="system-row">
+          <div id="btn-select" data-control="select" role="button" aria-label="Select">SELECT</div>
+          <div class="brand">MIRROR MAZE</div>
+          <div id="btn-start" data-control="start" role="button" aria-label="Start">START</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
